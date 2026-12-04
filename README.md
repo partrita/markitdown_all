@@ -1,5 +1,8 @@
 # MarkitDown_all
 
+[![Python 3.11–3.13](https://img.shields.io/badge/python-3.11%E2%80%933.13-3776AB?logo=python&logoColor=white)](https://www.python.org/downloads/)
+[![License](https://img.shields.io/github/license/partrita/markitdown_all.svg)](https://github.com/partrita/markitdown_all/blob/main/LICENSE)
+
 This repository uses the markitdown library to naively convert all convertible files within a folder into markdown files.
 
 ## How to use
